@@ -1,0 +1,14 @@
+{
+  "name": "samjha-hisaab",
+  "version": "2.0.0",
+  "private": false,
+  "description": "Voice-first, mutually acknowledged household wage and attendance ledger",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

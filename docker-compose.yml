@@ -1,0 +1,16 @@
+services:
+  samjha-hisaab:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: "3000"
+      DATA_DIR: /app/data
+    volumes:
+      - samjha_data:/app/data
+    restart: unless-stopped
+    init: true
+volumes:
+  samjha_data:
